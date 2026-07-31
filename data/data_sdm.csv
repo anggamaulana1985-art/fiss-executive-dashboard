@@ -1,0 +1,25 @@
+﻿ID SDM,Nama,Program Studi,Status,Pendidikan,Jabatan Akademik,Sertifikasi,Status BKD,Beban SKS,Tahun Pensiun
+SDM-001,Dosen DKV 01,DKV,Dosen Tetap,S3,Asisten Ahli,Sudah,Memenuhi,12,2029
+SDM-002,Dosen DKV 02,DKV,Dosen Tetap,S3,Lektor,Sudah,Memenuhi,14,2031
+SDM-003,Dosen DKV 03,DKV,Dosen Tetap,S2,Lektor Kepala,Belum,Memenuhi,16,2033
+SDM-004,Dosen DKV 04,DKV,Dosen Tetap,S2,Tenaga Pengajar,Sudah,Perlu Perbaikan,18,2035
+SDM-005,Dosen DKV 05,DKV,Dosen Tetap,S2,Asisten Ahli,Sudah,Memenuhi,13,2037
+SDM-006,Dosen DKV 06,DKV,Dosen Tidak Tetap,S2,Lektor,Belum,Memenuhi,10,2039
+SDM-007,Dosen Fotografi 01,Fotografi,Dosen Tetap,S3,Lektor,Sudah,Memenuhi,12,2030
+SDM-008,Dosen Fotografi 02,Fotografi,Dosen Tetap,S3,Lektor Kepala,Sudah,Memenuhi,14,2032
+SDM-009,Dosen Fotografi 03,Fotografi,Dosen Tetap,S2,Tenaga Pengajar,Belum,Memenuhi,16,2034
+SDM-010,Dosen Fotografi 04,Fotografi,Dosen Tetap,S2,Asisten Ahli,Sudah,Perlu Perbaikan,18,2036
+SDM-011,Dosen Fotografi 05,Fotografi,Dosen Tetap,S2,Lektor,Sudah,Memenuhi,13,2038
+SDM-012,Dosen Fotografi 06,Fotografi,Dosen Tidak Tetap,S2,Lektor Kepala,Belum,Memenuhi,10,2040
+SDM-013,Dosen Seni Musik 01,Seni Musik,Dosen Tetap,S3,Lektor Kepala,Sudah,Memenuhi,12,2031
+SDM-014,Dosen Seni Musik 02,Seni Musik,Dosen Tetap,S3,Tenaga Pengajar,Sudah,Memenuhi,14,2033
+SDM-015,Dosen Seni Musik 03,Seni Musik,Dosen Tetap,S2,Asisten Ahli,Belum,Memenuhi,16,2035
+SDM-016,Dosen Seni Musik 04,Seni Musik,Dosen Tetap,S2,Lektor,Sudah,Perlu Perbaikan,18,2037
+SDM-017,Dosen Seni Musik 05,Seni Musik,Dosen Tetap,S2,Lektor Kepala,Sudah,Memenuhi,13,2039
+SDM-018,Dosen Seni Musik 06,Seni Musik,Dosen Tidak Tetap,S2,Tenaga Pengajar,Belum,Memenuhi,10,2041
+SDM-019,Dosen Sastra Inggris 01,Sastra Inggris,Dosen Tetap,S3,Tenaga Pengajar,Sudah,Memenuhi,12,2032
+SDM-020,Dosen Sastra Inggris 02,Sastra Inggris,Dosen Tetap,S3,Asisten Ahli,Sudah,Memenuhi,14,2034
+SDM-021,Dosen Sastra Inggris 03,Sastra Inggris,Dosen Tetap,S2,Lektor,Belum,Memenuhi,16,2036
+SDM-022,Dosen Sastra Inggris 04,Sastra Inggris,Dosen Tetap,S2,Lektor Kepala,Sudah,Perlu Perbaikan,18,2038
+SDM-023,Dosen Sastra Inggris 05,Sastra Inggris,Dosen Tetap,S2,Tenaga Pengajar,Sudah,Memenuhi,13,2040
+SDM-024,Dosen Sastra Inggris 06,Sastra Inggris,Dosen Tidak Tetap,S2,Asisten Ahli,Belum,Memenuhi,10,2042

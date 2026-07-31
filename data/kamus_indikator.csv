@@ -1,0 +1,14 @@
+﻿Modul,Indikator,Definisi,Sumber Data,Frekuensi Pembaruan,Penanggung Jawab
+Executive Summary,Capaian PMB,Registrasi dibagi target penerimaan pada tahun berjalan.,Data PMB,Harian saat masa PMB,Tim PMB/Wadek III
+Executive Summary,Serapan Anggaran,Realisasi dibagi pagu anggaran.,RKAT dan Keuangan,Bulanan,Wadek II/Keuangan
+PMB,Registrasi,Calon mahasiswa yang telah menyelesaikan registrasi sesuai definisi institusi.,Sistem PMB,Harian,Tim PMB
+PMB,Konversi,Registrasi dibagi jumlah pendaftar.,Sistem PMB,Harian,Tim PMB
+RKAT,Pagu,Anggaran yang disetujui untuk program/kegiatan.,RKAT,Tahunan dan saat revisi,Wadek II
+RKAT,Realisasi,Pengeluaran yang telah dibukukan dan diverifikasi.,Sistem Keuangan,Bulanan,Bagian Keuangan
+SDM,Dosen Tetap,Dosen dengan status tetap sesuai data SDM resmi.,Sistem SDM,Semesteran,Bagian SDM
+SDM,Status BKD,Status pemenuhan BKD pada periode pelaporan.,SISTER/BKD,Semesteran,Dosen dan Admin BKD
+Akademik,Risiko DO,Mahasiswa yang memenuhi kriteria peringatan akademik institusi.,SIAKAD,Bulanan,Prodi/Wadek I
+Akademik,Lulus Tepat Waktu,Persentase lulusan sesuai batas masa studi yang ditetapkan.,SIAKAD/PDDIKTI,Semesteran,Prodi/Wadek I
+Tridarma,Publikasi,Luaran publikasi pada periode yang telah diverifikasi.,SINTA/Repositori,Triwulanan,Unit Penelitian
+Akreditasi,Kelengkapan LED,Persentase komponen LED yang tersedia dan tervalidasi.,Folder Akreditasi,Bulanan,Tim Akreditasi
+Akreditasi,Capaian IKU,Jumlah indikator tercapai dibagi seluruh indikator yang ditetapkan.,Dokumen Kinerja,Triwulanan,Pimpinan dan PIC IKU
